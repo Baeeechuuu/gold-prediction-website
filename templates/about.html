@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - Gold Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-coins"></i>
+                <span>Gold Predictor</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">Beranda</a></li>
+                <li><a href="/predict">Prediksi</a></li>
+                <li><a href="/about" class="active">Tentang</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="page-header">
+                <h1><i class="fas fa-info-circle"></i> Tentang Gold Predictor</h1>
+                <p>Platform Prediksi Harga Emas Berbasis Machine Learning</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-intro">
+                    <div class="about-text">
+                        <h2>Apa itu Gold Predictor?</h2>
+                        <p>Gold Predictor adalah platform prediksi harga emas yang menggunakan teknologi machine learning untuk membantu investor dan trader membuat keputusan yang lebih informed. Dengan menganalisis berbagai indikator pasar global, sistem kami dapat memprediksi harga emas dengan akurasi tinggi.</p>
+                        <p>Platform ini dibangun menggunakan algoritma XGBoost, salah satu algoritma machine learning terbaik untuk prediksi data time series dan regresi.</p>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technology Stack -->
+                <div class="tech-stack">
+                    <h2>Teknologi yang Digunakan</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <i class="fab fa-python"></i>
+                            <h3>Python</h3>
+                            <p>Bahasa pemrograman utama untuk backend dan machine learning</p>
+                        </div>
+                        <div class="tech-card">
+                            <i class="fas fa-flask"></i>
+                            <h3>Flask</h3>
+                            <p>Framework web untuk membangun aplikasi yang cepat dan efisien</p>
+                        </div>
+                        <div class="tech-card">
+                            <i class="fas fa-robot"></i>
+                            <h3>XGBoost</h3>
+                            <p>Algoritma machine learning untuk prediksi yang akurat</p>
+                        </div>
+                        <div class="tech-card">
+                            <i class="fas fa-chart-bar"></i>
+                            <h3>Pandas & NumPy</h3>
+                            <p>Library untuk analisis dan manipulasi data</p>
+                        </div>
+                        <div class="tech-card">
+                            <i class="fab fa-html5"></i>
+                            <h3>HTML5 & CSS3</h3>
+                            <p>Teknologi frontend untuk interface yang modern</p>
+                        </div>
+                        <div class="tech-card">
+                            <i class="fab fa-js"></i>
+                            <h3>JavaScript</h3>
+                            <p>Untuk interaktivitas dan komunikasi dengan backend</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Model Info -->
+                <div class="model-info">
+                    <h2>Tentang Model Prediksi</h2>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <i class="fas fa-database"></i>
+                            <h3>Data Training</h3>
+                            <p>Model dilatih menggunakan data historis harga emas dan indikator pasar dari tahun 2008 hingga sekarang, dengan lebih dari 2000+ data points.</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-cogs"></i>
+                            <h3>Fitur Input</h3>
+                            <ul class="feature-list">
+                                <li><strong>SPX:</strong> S&P 500 Index - Indikator kesehatan pasar saham AS</li>
+                                <li><strong>USO:</strong> United States Oil Fund - Harga minyak</li>
+                                <li><strong>SLV:</strong> Silver ETF - Harga perak</li>
+                                <li><strong>EUR/USD:</strong> Nilai tukar Euro terhadap Dolar</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Algoritma</h3>
+                            <p>Menggunakan XGBoost (Extreme Gradient Boosting) dengan konfigurasi optimal:</p>
+                            <ul class="feature-list">
+                                <li>500 estimators untuk akurasi tinggi</li>
+                                <li>Learning rate 0.05</li>
+                                <li>Max depth 5 untuk menghindari overfitting</li>
+                                <li>Subsample dan colsample 0.8</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Preprocessing</h3>
+                            <p>Data diproses melalui beberapa tahap:</p>
+                            <ul class="feature-list">
+                                <li>Penanganan missing values</li>
+                                <li>Deteksi dan penghapusan outliers</li>
+                                <li>Feature correlation analysis</li>
+                                <li>Normalisasi dengan MinMaxScaler</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- How to Use -->
+                <div class="how-to-use">
+                    <h2>Cara Menggunakan</h2>
+                    <div class="steps-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">1</div>
+                            <div class="timeline-content">
+                                <h3>Latih Model</h3>
+                                <p>Klik tombol "Latih Model" di halaman Prediksi. Proses ini hanya perlu dilakukan sekali dan akan menyimpan model untuk digunakan berulang kali.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">2</div>
+                            <div class="timeline-content">
+                                <h3>Input Data</h3>
+                                <p>Masukkan nilai-nilai indikator pasar (SPX, USO, SLV, EUR/USD) pada form yang tersedia. Anda juga bisa menggunakan contoh data untuk mencoba.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">3</div>
+                            <div class="timeline-content">
+                                <h3>Dapatkan Prediksi</h3>
+                                <p>Klik "Prediksi Sekarang" dan tunggu beberapa detik. Hasil prediksi harga emas akan ditampilkan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Disclaimer -->
+                <div class="disclaimer">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <h3>Disclaimer</h3>
+                        <p>Prediksi yang dihasilkan oleh sistem ini adalah untuk tujuan edukasi dan referensi saja. Hasil prediksi tidak menjamin pergerakan harga emas yang sebenarnya di masa depan. Selalu lakukan riset dan konsultasi dengan profesional sebelum membuat keputusan investasi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-coins"></i> Gold Predictor</h3>
+                    <p>Platform prediksi harga emas berbasis machine learning menggunakan algoritma XGBoost.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="/">Beranda</a></li>
+                        <li><a href="/predict">Prediksi</a></li>
+                        <li><a href="/about">Tentang</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Teknologi</h4>
+                    <ul>
+                        <li>XGBoost</li>
+                        <li>Flask</li>
+                        <li>Python</li>
+                        <li>Machine Learning</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gold Predictor. Powered by Flask & Python | Machine Learning Application</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
